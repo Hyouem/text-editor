@@ -2,12 +2,6 @@
 
 <br/>
 
-```
-╔════════════════════════════════════════╗
-║           ✍  TEXT EDITOR              ║
-╚════════════════════════════════════════╝
-```
-
 **An online Markdown editor powered by React + GraphQL**
 
 [![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=white)](https://reactjs.org/)
